@@ -982,6 +982,191 @@
     .btn-primary, .btn-ghost { text-align: center; }
   }
 
+
+  /* ===== CONTATO GOLD SECTION ===== */
+  .contato-gold {
+    background: #F5A623;
+    padding: 100px 60px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .contato-gold::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(0,0,0,0.06) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(0,0,0,0.06) 1px, transparent 1px);
+    background-size: 48px 48px;
+  }
+
+  .contato-gold-inner {
+    position: relative;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+  }
+
+  .contato-gold-label {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.72rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: rgba(0,0,0,0.45);
+    margin-bottom: 20px;
+  }
+
+  .contato-gold-title {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 900;
+    font-size: clamp(3.5rem, 6vw, 5.5rem);
+    text-transform: uppercase;
+    letter-spacing: -0.02em;
+    line-height: 0.9;
+    color: #000;
+    margin-bottom: 28px;
+  }
+
+  .contato-gold-sub {
+    font-size: 1rem;
+    line-height: 1.65;
+    color: rgba(0,0,0,0.65);
+    max-width: 420px;
+    margin-bottom: 40px;
+  }
+
+  .contato-gold-btns {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+  }
+
+  .btn-contato-dark {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 900;
+    font-size: 0.95rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    background: #000;
+    color: #F5A623;
+    padding: 16px 36px;
+    text-decoration: none;
+    transition: all 0.2s;
+    clip-path: polygon(0 0, calc(100% - 8px) 0, 100% 8px, 100% 100%, 8px 100%, 0 calc(100% - 8px));
+  }
+  .btn-contato-dark:hover { background: #111; transform: translateY(-2px); }
+
+  /* INFO CARDS */
+  .contato-gold-right {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .contato-info-card {
+    background: rgba(0,0,0,0.12);
+    padding: 18px 24px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    text-decoration: none;
+    transition: background 0.2s;
+    cursor: default;
+  }
+  a.contato-info-card { cursor: pointer; }
+  a.contato-info-card:hover { background: rgba(0,0,0,0.2); }
+
+  .contato-info-icon {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 900;
+    font-size: 1rem;
+    color: #F5A623;
+    background: #000;
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    letter-spacing: 0;
+  }
+
+  .contato-info-label {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.6rem;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: rgba(0,0,0,0.5);
+    margin-bottom: 3px;
+  }
+
+  .contato-info-value {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 900;
+    font-size: 1rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #000;
+  }
+
+  /* FOOTER NEW */
+  .footer-new {
+    position: relative;
+    z-index: 1;
+    background: #0E0E0E;
+    border-top: 1px solid #222;
+    padding: 32px 60px;
+  }
+
+  .footer-new-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .footer-new-logo {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 900;
+    font-size: 1.3rem;
+    letter-spacing: 0.08em;
+    color: #F2F2F2;
+  }
+  .footer-new-logo span { color: #F5A623; }
+
+  .footer-new-tagline {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.62rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: rgba(242,242,242,0.3);
+    font-style: italic;
+  }
+
+  .footer-new-copy {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.6rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  /* MOBILE - contato gold */
+  @media (max-width: 768px) {
+    .contato-gold { padding: 70px 20px; }
+    .contato-gold-inner { grid-template-columns: 1fr; gap: 48px; }
+    .footer-new { padding: 28px 20px; }
+    .footer-new-inner { flex-direction: column; text-align: center; gap: 10px; }
+    .contato-gold-btns { flex-direction: column; }
+    .btn-contato-dark { text-align: center; }
+  }
+
 </style>
 </head>
 <body>
@@ -1336,57 +1521,70 @@
   </div>
 </section>
 
-<!-- CTA SECTION -->
-<div class="cta-section">
-  <div class="cta-inner">
-    <div class="cta-text">
-      <p class="cta-label">Próximo passo</p>
-      <h2 class="cta-title">PRONTO PARA<br>ACELERAR?</h2>
-      <p class="cta-sub">Se sua empresa tem dados e quer transformá-los em crescimento real, vamos conversar.</p>
-    </div>
-    <div class="cta-buttons">
-      <a href="https://wa.me/5519989660638" class="btn-dark">WhatsApp</a>
-      <a href="mailto:gabrieldantas.gdbusiness@gmail.com" class="btn-outline-dark">E-mail</a>
+<!-- CONTATO SECTION (gold background like reference) -->
+<section id="contato" style="padding:0; position:relative; z-index:1;">
+
+  <!-- GOLD CTA BLOCK -->
+  <div class="contato-gold">
+    <div class="contato-gold-inner">
+      <div class="contato-gold-left">
+        <p class="contato-gold-label">// VAMOS CONSTRUIR</p>
+        <h2 class="contato-gold-title">ALGO QUE<br>DOMINA</h2>
+        <p class="contato-gold-sub">Aberto a novos projetos, colaborações e conversas sobre dados, IA e automação. Se você acredita que análises certas geram resultado real — fala comigo.</p>
+        <div class="contato-gold-btns">
+          <a href="https://wa.me/5519989660638" class="btn-contato-dark" target="_blank">WHATSAPP →</a>
+          <a href="https://www.linkedin.com/in/gabriel-dantas-porteiro-8540231ab/" class="btn-contato-dark" target="_blank">LINKEDIN →</a>
+        </div>
+      </div>
+      <div class="contato-gold-right">
+        <a href="https://www.linkedin.com/in/gabriel-dantas-porteiro-8540231ab/" class="contato-info-card" target="_blank">
+          <div class="contato-info-icon">in</div>
+          <div>
+            <div class="contato-info-label">LINKEDIN</div>
+            <div class="contato-info-value">GABRIEL DANTAS PORTEIRO</div>
+          </div>
+        </a>
+        <a href="mailto:gabrieldantas.gdbusiness@gmail.com" class="contato-info-card">
+          <div class="contato-info-icon">@</div>
+          <div>
+            <div class="contato-info-label">E-MAIL</div>
+            <div class="contato-info-value">GABRIELDANTAS.GDBUSINESS</div>
+          </div>
+        </a>
+        <a href="https://wa.me/5519989660638" class="contato-info-card" target="_blank">
+          <div class="contato-info-icon">💬</div>
+          <div>
+            <div class="contato-info-label">WHATSAPP</div>
+            <div class="contato-info-value">(19) 98966-0638</div>
+          </div>
+        </a>
+        <a href="https://startech.com.br" class="contato-info-card" target="_blank">
+          <div class="contato-info-icon" style="font-size:0.75rem;">★</div>
+          <div>
+            <div class="contato-info-label">EMPRESA</div>
+            <div class="contato-info-value">STAR TECH · CEO</div>
+          </div>
+        </a>
+        <div class="contato-info-card">
+          <div class="contato-info-icon">📍</div>
+          <div>
+            <div class="contato-info-label">LOCALIZAÇÃO</div>
+            <div class="contato-info-value">CAMPINAS, SÃO PAULO</div>
+          </div>
+        </div>
+      </div>
     </div>
   </div>
-</div>
 
-<!-- CONTATO -->
-<section id="contato">
-  <div class="contato-section">
-    <div class="reveal">
-      <p class="section-label">Fale comigo</p>
-      <h2 class="section-title">ENTRE EM <span class="accent">CONTATO</span></h2>
-      <div class="section-divider"></div>
-    </div>
-
-    <div class="contato-grid">
-      <a href="https://www.linkedin.com/in/gabriel-dantas-porteiro-8540231ab/" class="contato-card reveal reveal-delay-1" target="_blank">
-        <div class="contato-icon">💼</div>
-        <div class="contato-platform">LinkedIn</div>
-        <div class="contato-handle">Gabriel Dantas</div>
-        <div class="contato-desc">Conexão profissional e networking</div>
-      </a>
-      <a href="https://wa.me/5519989660638" class="contato-card reveal reveal-delay-2" target="_blank">
-        <div class="contato-icon">💬</div>
-        <div class="contato-platform">WhatsApp</div>
-        <div class="contato-handle">Resposta Rápida</div>
-        <div class="contato-desc">Para projetos e oportunidades</div>
-      </a>
-      <a href="mailto:gabrieldantas.gdbusiness@gmail.com" class="contato-card reveal reveal-delay-3">
-        <div class="contato-icon">✉️</div>
-        <div class="contato-platform">E-mail</div>
-        <div class="contato-handle">gabrieldantas.gdbusiness@gmail.com</div>
-        <div class="contato-desc">Para propostas detalhadas</div>
-      </a>
-    </div>
-  </div>
 </section>
 
 <!-- FOOTER -->
-<footer>
-  <div class="footer-logo">GABRIEL <span>DANTAS</span> — DADOS & IA</div>
-  <div class="footer-text">© 2026 — Todos os direitos reservados</div>
+<footer class="footer-new">
+  <div class="footer-new-inner">
+    <div class="footer-new-logo">STAR<span>TECH</span></div>
+    <div class="footer-new-tagline">TECNOLOGIA QUE LIDERA. AUTOMAÇÃO QUE DOMINA.</div>
+    <div class="footer-new-copy">© 2026 STAR TECH · GABRIEL DANTAS PORTEIRO</div>
+  </div>
 </footer>
 
 <script>
